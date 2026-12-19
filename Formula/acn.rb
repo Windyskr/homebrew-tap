@@ -4,7 +4,7 @@ class Acn < Formula
   desc "Agent Completion Notification - Agent 任务完成通知（Claude Code / Codex → 飞书 / Bark）"
   homepage "https://github.com/windyskr/agent-completion-notification"
   url "https://github.com/windyskr/agent-completion-notification/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "7d0907877fc9a8492806685c9272db4b98ae7275362992fde50308586a89892a"
+  sha256 "d01c275781cef47f0c98302e6fc8c45da270d21c9be2c7e7266d4554f6312e35"
   license "MIT"
   head "https://github.com/windyskr/agent-completion-notification.git", branch: "main"
 
